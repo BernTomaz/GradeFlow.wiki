@@ -1,8 +1,8 @@
 # Testes
 
-## Estrategia
+## Estratégia
 
-Os testes automatizados cobrem regras de negocio, servicos de aplicacao, estrategias de correcao e fluxos de autenticacao.
+Os testes automatizados cobrem regras de negócio, serviços de aplicação, estratégias de correção e fluxos de autenticação.
 
 ## Backend
 

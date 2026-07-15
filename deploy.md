@@ -4,13 +4,13 @@
 
 Planejado.
 
-## Ambiente de Producao
+## Ambiente de Produção
 
-A infraestrutura de producao ainda sera definida.
+A infraestrutura de produção ainda será definida.
 
 ## Itens a Documentar
 
-- Variaveis de ambiente
+- Variáveis de ambiente
 - Banco de dados
-- URLs publicas
-- Processo de publicacao
+- URLs públicas
+- Processo de publicação

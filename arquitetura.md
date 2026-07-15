@@ -1,14 +1,14 @@
 # Arquitetura
 
-## Visao Geral
+## Visão Geral
 
-O GradeFlow usa arquitetura em camadas para separar regras de negocio, casos de uso, persistencia e exposicao HTTP.
+O GradeFlow usa arquitetura em camadas para separar regras de negócio, casos de uso, persistência e exposição HTTP.
 
 ## Camadas
 
 ### Domain
 
-Responsavel pelas regras de negocio e entidades principais:
+Responsável pelas regras de negócio e entidades principais:
 
 - Assignment
 - Question
@@ -21,33 +21,33 @@ Responsavel pelas regras de negocio e entidades principais:
 
 ### Application
 
-Responsavel pelos casos de uso da aplicacao:
+Responsável pelos casos de uso da aplicação:
 
 - Services
 - DTOs
 - Interfaces
-- Strategies de correcao
-- Regras de aplicacao
+- Strategies de correção
+- Regras de aplicação
 
 ### Infrastructure
 
-Responsavel pelo acesso a dados:
+Responsável pelo acesso a dados:
 
 - Entity Framework Core
 - Repositories
 - Migrations
-- Configuracoes do banco
+- Configurações do banco
 
 ### API
 
-Responsavel pela exposicao dos endpoints REST:
+Responsável pela exposição dos endpoints REST:
 
 - Controllers
 - Middlewares
-- Autenticacao
-- Autorizacao
+- Autenticação
+- Autorização
 - Swagger/OpenAPI
 
 ### Web
 
-Frontend Angular responsavel pela interface do usuario.
+Frontend Angular responsável pela interface do usuário.

@@ -1,16 +1,16 @@
 # GradeFlow Wiki
 
-## Visao Geral
+## Visão Geral
 
-GradeFlow e um sistema web para criacao de avaliacoes, definicao de gabaritos estruturados, correcao automatica de respostas e revisao manual de resultados.
+GradeFlow é um sistema web para criação de avaliações, definição de gabaritos estruturados, correção automática de respostas e revisão manual de resultados.
 
 ## Objetivos
 
 - Demonstrar conhecimentos em .NET e Angular.
 - Aplicar arquitetura em camadas.
-- Automatizar a correcao de respostas estruturadas.
-- Permitir revisao manual e auditoria de resultados.
-- Servir como projeto de portfolio.
+- Automatizar a correção de respostas estruturadas.
+- Permitir revisão manual e auditoria de resultados.
+- Servir como projeto de portfólio.
 
 ## Tecnologias
 
@@ -37,13 +37,13 @@ GradeFlow e um sistema web para criacao de avaliacoes, definicao de gabaritos es
 - Docker Compose
 - Deploy em nuvem
 
-## Paginas
+## Páginas
 
 - [Arquitetura](arquitetura.md)
-- [Dominio](dominio.md)
-- [Correcao Automatica](correcao-automatica.md)
+- [Domínio](dominio.md)
+- [Correção Automática](correcao-automatica.md)
 - [API](api.md)
-- [Autenticacao e Autorizacao](autenticacao-autorizacao.md)
+- [Autenticação e Autorização](autenticacao-autorizacao.md)
 - [Frontend Angular](frontend-angular.md)
 - [Banco de Dados](banco-de-dados.md)
 - [Testes](testes.md)
@@ -51,6 +51,6 @@ GradeFlow e um sistema web para criacao de avaliacoes, definicao de gabaritos es
 - [Docker](docker.md)
 - [Deploy](deploy.md)
 - [Roadmap](roadmap.md)
-- [Decisoes Tecnicas](decisoes-tecnicas.md)
-- [Contribuicao](contribuicao.md)
-- [Glossario](glossario.md)
+- [Decisões Técnicas](decisoes-tecnicas.md)
+- [Contribuição](contribuicao.md)
+- [Glossário](glossario.md)

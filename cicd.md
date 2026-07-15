@@ -8,7 +8,7 @@ Planejado.
 
 1. Build
 2. Testes
-3. Publicacao
+3. Publicação
 4. Deploy
 
 ## Ferramenta

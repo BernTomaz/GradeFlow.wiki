@@ -12,4 +12,4 @@ Planejado.
 
 ## Objetivo
 
-Permitir execucao local padronizada e facilitar deploy futuro.
+Permitir execução local padronizada e facilitar deploy futuro.

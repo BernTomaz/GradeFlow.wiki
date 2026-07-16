@@ -1,19 +1,19 @@
-# Decisoes Tecnicas
+# Decisões Técnicas
 
-Cada decisao tecnica deve registrar:
+Cada decisão técnica deve registrar:
 
 - Contexto
 - Alternativas consideradas
-- Motivo da decisao
-- Beneficios obtidos
+- Motivo da decisão
+- Benefícios obtidos
 
 ## Por que Angular?
 
-Angular foi escolhido por oferecer uma estrutura completa para aplicacoes web com rotas, formularios reativos, HTTP e organizacao por features.
+Angular foi escolhido por oferecer uma estrutura completa para aplicações web com rotas, formulários reativos, HTTP e organização por features.
 
 ## Por que ASP.NET Core?
 
-ASP.NET Core foi escolhido por ser uma plataforma moderna para APIs, com boa integracao com C#, Entity Framework Core, autenticacao e testes.
+ASP.NET Core foi escolhido por ser uma plataforma moderna para APIs, com boa integração com C#, Entity Framework Core, autenticação e testes.
 
 ## Por que SQL Server?
 
@@ -21,16 +21,16 @@ SQL Server foi escolhido por combinar bem com Entity Framework Core e com o ecos
 
 ## Por que JWT?
 
-JWT permite autenticar requisicoes HTTP de forma stateless e integrar frontend e backend com simplicidade.
+JWT permite autenticar requisições HTTP de forma stateless e integrar frontend e backend com simplicidade.
 
 ## Por que Strategy Pattern?
 
-O Strategy Pattern separa a regra de correcao de cada tipo de questao e evita concentrar logica de negocio nos controllers.
+O Strategy Pattern separa a regra de correção de cada tipo de questão e evita concentrar lógica de negócio nos controllers.
 
 ## Por que Entity Framework Core?
 
-Entity Framework Core reduz codigo de acesso a dados, permite migrations versionadas e mantem o modelo relacional integrado ao dominio.
+Entity Framework Core reduz código de acesso a dados, permite migrations versionadas e mantém o modelo relacional integrado ao domínio.
 
 ## Por que arquitetura em camadas?
 
-A arquitetura em camadas separa responsabilidades e facilita manutencao, testes e evolucao do projeto.
+A arquitetura em camadas separa responsabilidades e facilita manutenção, testes e evolução do projeto.

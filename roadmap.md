@@ -1,32 +1,30 @@
 # Roadmap
 
-## Concluido
+## Concluído
 
 - Backend em ASP.NET Core Web API
 - Arquitetura em camadas
-- Modelagem de dominio
+- Modelagem de domínio
 - Entity Framework Core
-- Motor de correcao automatica
-- Revisao manual
-- Auditoria de correcao
-- Autenticacao JWT
+- Motor de correção automática
+- Revisão manual
+- Auditoria de correção
+- Autenticação JWT
 - Frontend Angular
 - Testes automatizados
 - CI com GitHub Actions
 - Docker Compose local
 - Health check
-- Estrategia controlada de migrations
+- Estratégia controlada de migrations
 
 ## Em Desenvolvimento
 
-- Organizacao da documentacao do projeto
-- Importacao, relatorios e exportacao
+- Organização da documentação do projeto
+- Importação, relatórios e exportação
 
 ## Futuro
 
-- Deploy publico
-- Relatorios
-- Exportacao de notas
+- Deploy público
 - Dashboard
-- Metricas
-- Melhorias de seguranca
+- Métricas
+- Melhorias de segurança

@@ -1,6 +1,6 @@
 # Banco de Dados
 
-## Visao Geral
+## Visão Geral
 
 O GradeFlow usa SQL Server com Entity Framework Core Migrations.
 
@@ -17,6 +17,6 @@ O GradeFlow usa SQL Server com Entity Framework Core Migrations.
 
 ## Migrations
 
-As migrations versionadas criam a estrutura relacional, relacionamentos, indices e evolucoes do modelo.
+As migrations versionadas criam a estrutura relacional, relacionamentos, índices e evoluções do modelo.
 
-Para ambientes Docker, homologacao e producao, a estrategia atual e gerar script SQL idempotente e aplicar de forma controlada antes da publicacao da aplicacao.
+Para ambientes Docker, homologação e produção, a estratégia atual é gerar script SQL idempotente e aplicar de forma controlada antes da publicação da aplicação.

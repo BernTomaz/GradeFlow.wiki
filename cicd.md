@@ -4,7 +4,7 @@
 
 CI implementado.
 
-Deploy publico fica para a etapa final do projeto.
+Deploy público fica para a etapa final do projeto.
 
 ## Pipeline Atual
 

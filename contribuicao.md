@@ -1,4 +1,4 @@
-# Contribuicao
+# Contribuição
 
 ## Como Executar Localmente
 
@@ -29,7 +29,7 @@ npm install
 npm start
 ```
 
-Aplicacao:
+Aplicação:
 
 ```txt
 http://localhost:4200

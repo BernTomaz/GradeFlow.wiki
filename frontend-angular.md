@@ -1,8 +1,8 @@
 # Frontend Angular
 
-## Visao Geral
+## Visão Geral
 
-O frontend e uma aplicacao Angular 20 com componentes standalone, formularios reativos e comunicacao HTTP com a API.
+O frontend é uma aplicação Angular 20 com componentes standalone, formulários reativos e comunicação HTTP com a API.
 
 ## Estrutura
 
@@ -15,7 +15,7 @@ O frontend e uma aplicacao Angular 20 com componentes standalone, formularios re
 - Login e cadastro
 - Guards de rota
 - Interceptors HTTP
-- CRUD de avaliacoes
-- CRUD de questoes
-- CRUD de submissoes
-- Visualizacao de resultados
+- CRUD de avaliações
+- CRUD de questões
+- CRUD de submissões
+- Visualização de resultados

@@ -4,19 +4,19 @@
 
 Pendente para a etapa final do projeto.
 
-## Ambiente de Producao
+## Ambiente de Produção
 
-A infraestrutura de producao ainda sera definida quando a demonstracao publica estiver pronta.
+A infraestrutura de produção ainda será definida quando a demonstração pública estiver pronta.
 
 ## Itens a Documentar
 
-- Variaveis de ambiente
+- Variáveis de ambiente
 - Banco de dados
-- URLs publicas
-- Processo de publicacao
-- Estrategia de rollback
-- Smoke tests pos-deploy
+- URLs públicas
+- Processo de publicação
+- Estratégia de rollback
+- Smoke tests pós-deploy
 
-## Observacao
+## Observação
 
-CI, Docker local e estrategia de migrations ja estao preparados. O deploy publico depende da escolha de hospedagem e avaliacao de custo.
+CI, Docker local e estratégia de migrations já estão preparados. O deploy público depende da escolha de hospedagem e avaliação de custo.

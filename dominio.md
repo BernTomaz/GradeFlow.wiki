@@ -1,14 +1,14 @@
-# Dominio
+# Domínio
 
 ## Assignment
 
-Representa uma avaliacao.
+Representa uma avaliação.
 
 Responsabilidades:
 
-- Agrupar questoes.
-- Permitir submissoes.
-- Definir propriedade da avaliacao.
+- Agrupar questões.
+- Permitir submissões.
+- Definir propriedade da avaliação.
 
 Relacionamentos:
 
@@ -18,18 +18,18 @@ Relacionamentos:
 
 ## Question
 
-Representa uma questao dentro de uma avaliacao.
+Representa uma questão dentro de uma avaliação.
 
 Tipos suportados:
 
-- Multipla escolha
+- Múltipla escolha
 - Verdadeiro ou falso
-- Numerica
+- Numérica
 - Texto curto
 
 ## AnswerKey
 
-Representa o gabarito usado pelo motor de correcao.
+Representa o gabarito usado pelo motor de correção.
 
 ## Submission
 
@@ -38,25 +38,25 @@ Representa o envio de respostas de um aluno.
 Fluxo:
 
 1. Aluno envia respostas.
-2. Sistema executa correcao automatica.
-3. Resultado e armazenado.
-4. Respostas podem passar por revisao manual.
+2. Sistema executa correção automática.
+3. Resultado é armazenado.
+4. Respostas podem passar por revisão manual.
 
 ## StudentAnswer
 
-Representa uma resposta individual dentro de uma submissao.
+Representa uma resposta individual dentro de uma submissão.
 
 ## CorrectionResult
 
-Armazena a nota e o resultado consolidado da correcao.
+Armazena a nota e o resultado consolidado da correção.
 
 ## CorrectionLog
 
-Registra eventos relevantes da correcao para auditoria.
+Registra eventos relevantes da correção para auditoria.
 
 ## User
 
-Representa um usuario autenticado.
+Representa um usuário autenticado.
 
 Perfis:
 

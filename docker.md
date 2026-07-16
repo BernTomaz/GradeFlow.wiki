@@ -2,7 +2,7 @@
 
 ## Status
 
-Implementado para desenvolvimento e demonstracao local.
+Implementado para desenvolvimento e demonstração local.
 
 ## Containers
 
@@ -12,7 +12,7 @@ Implementado para desenvolvimento e demonstracao local.
 
 ## Objetivo
 
-Permitir execucao local padronizada e facilitar deploy futuro.
+Permitir execução local padronizada e facilitar deploy futuro.
 
 ## Comandos
 

@@ -19,7 +19,6 @@
 
 ## Em Desenvolvimento
 
-- Organização da documentação do projeto
 - Importação, relatórios e exportação
 
 ## Futuro

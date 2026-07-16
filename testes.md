@@ -23,5 +23,5 @@ Comando:
 
 ```powershell
 cd src/GradeFlow.Web
-npm test -- --watch=false
+npm test -- --watch=false --browsers=ChromeHeadless
 ```

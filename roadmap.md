@@ -12,16 +12,18 @@
 - Autenticacao JWT
 - Frontend Angular
 - Testes automatizados
+- CI com GitHub Actions
+- Docker Compose local
+- Health check
+- Estrategia controlada de migrations
 
 ## Em Desenvolvimento
 
 - Organizacao da documentacao do projeto
-- Preparacao para CI/CD, Docker e deploy
+- Importacao, relatorios e exportacao
 
 ## Futuro
 
-- GitHub Actions
-- Docker Compose
 - Deploy publico
 - Relatorios
 - Exportacao de notas

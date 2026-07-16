@@ -2,15 +2,25 @@
 
 ## Status
 
-Planejado.
+CI implementado.
 
-## Pipeline Previsto
+Deploy publico fica para a etapa final do projeto.
 
-1. Build
-2. Testes
-3. Publicacao
-4. Deploy
+## Pipeline Atual
+
+O workflow `CI` roda em push para `main` e pull requests para `main`.
+
+Valida:
+
+1. Restore, build e testes do backend.
+2. `npm ci`, build e testes do frontend.
 
 ## Ferramenta
 
 - GitHub Actions
+
+## Arquivo
+
+```text
+.github/workflows/ci.yml
+```

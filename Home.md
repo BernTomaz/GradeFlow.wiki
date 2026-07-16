@@ -35,7 +35,7 @@ GradeFlow e um sistema web para criacao de avaliacoes, definicao de gabaritos es
 - GitHub Actions
 - Docker
 - Docker Compose
-- Deploy em nuvem
+- Deploy em nuvem planejado para a etapa final
 
 ## Paginas
 

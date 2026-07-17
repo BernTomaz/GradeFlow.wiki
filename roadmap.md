@@ -16,10 +16,14 @@
 - Docker Compose local
 - Health check
 - Estratégia controlada de migrations
+- Importação CSV de submissões
+- Exportação CSV, Excel e PDF
+- Layout responsivo com sidebar recolhível
+- Tema claro, escuro e conforme o sistema
 
 ## Em Desenvolvimento
 
-- Importação, relatórios e exportação
+- Refinamento de UX e documentação
 
 ## Futuro
 
@@ -27,3 +31,4 @@
 - Dashboard
 - Métricas
 - Melhorias de segurança
+- Importação XLSX, se houver demanda real

@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-GradeFlow é um sistema web para criação de avaliações, definição de gabaritos estruturados, correção automática de respostas e revisão manual de resultados.
+GradeFlow é um sistema web para criação de avaliações, definição de gabaritos estruturados, correção automática de respostas, revisão manual de resultados, importação CSV e exportação de relatórios.
 
 ## Objetivos
 
@@ -29,12 +29,15 @@ GradeFlow é um sistema web para criação de avaliações, definição de gabar
 - Reactive Forms
 - Angular Router
 - HTTP Interceptors
+- PrimeNG Aura
+- PrimeIcons
 
 ### DevOps
 
 - GitHub Actions
 - Docker
 - Docker Compose
+- Docker Compose local
 - Deploy em nuvem planejado para a etapa final
 
 ## Páginas

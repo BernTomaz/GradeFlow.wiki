@@ -19,3 +19,8 @@ O frontend é uma aplicação Angular 20 com componentes standalone, formulário
 - CRUD de questões
 - CRUD de submissões
 - Visualização de resultados
+- Importação de submissões via CSV
+- Relatórios por avaliação
+- Exportação CSV, Excel e PDF
+- Tema claro, escuro e conforme o sistema
+- Layout responsivo com sidebar recolhível

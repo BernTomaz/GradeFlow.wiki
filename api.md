@@ -18,6 +18,11 @@ A API expõe endpoints REST para avaliações, questões, submissões, correçã
 | Correção de Questão | POST `/api/submissions/{id}/questions/{questionId}/correct` |
 | Revisão Manual | PUT `/api/student-answers/{answerId}/review` |
 | Auditoria | GET `/api/submissions/{id}/correction-logs` |
+| Relatório | GET `/api/assignments/{assignmentId}/report` |
+| Importação CSV | POST `/api/assignments/{assignmentId}/submissions/import` |
+| Exportação CSV | GET `/api/assignments/{assignmentId}/export/csv` |
+| Exportação Excel | GET `/api/assignments/{assignmentId}/export/excel` |
+| Exportação PDF | GET `/api/assignments/{assignmentId}/export/pdf` |
 | Cadastro | POST `/api/auth/register` |
 | Login | POST `/api/auth/login` |
 | Alteração de senha | POST `/api/auth/change-password` |

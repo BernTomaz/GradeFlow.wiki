@@ -4,7 +4,7 @@
 
 CI implementado.
 
-Deploy público fica para a etapa final do projeto.
+Deploy público fica para a etapa 13, depois do fechamento para demonstração do MVP.
 
 ## Pipeline Atual
 

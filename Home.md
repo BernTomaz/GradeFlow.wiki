@@ -4,6 +4,16 @@
 
 GradeFlow é um sistema web para criação de avaliações, definição de gabaritos estruturados, correção automática de respostas, revisão manual de resultados, importação CSV e exportação de relatórios.
 
+## Status Atual
+
+O MVP principal está implementado até a etapa 11.
+
+Próximas etapas:
+
+1. Fechamento para demonstração do MVP.
+2. Deploy público final.
+3. Recursos futuros, como turmas, upload, OCR e IA assistiva.
+
 ## Objetivos
 
 - Demonstrar conhecimentos em .NET e Angular.
@@ -38,7 +48,7 @@ GradeFlow é um sistema web para criação de avaliações, definição de gabar
 - Docker
 - Docker Compose
 - Docker Compose local
-- Deploy em nuvem planejado para a etapa final
+- Deploy público planejado para depois do fechamento da demonstração
 
 ## Páginas
 

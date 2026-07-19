@@ -23,12 +23,26 @@
 
 ## Em Desenvolvimento
 
+- Fechamento para demonstração do MVP
+- Dashboard administrativo simples, se necessário
 - Refinamento de UX e documentação
+
+## Próxima Etapa Operacional
+
+- Deploy público final
+- Escolha de hospedagem
+- Configuração de secrets
+- Aplicação controlada de migrations
+- Validação pública do fluxo principal
 
 ## Futuro
 
-- Deploy público
-- Dashboard
-- Métricas
-- Melhorias de segurança
+- Turmas e cursos
+- Cadastro completo de alunos
+- Histórico por aluno
+- Questões de multi-seleção
+- Pontuação parcial
 - Importação XLSX, se houver demanda real
+- Upload de arquivos
+- OCR
+- IA assistiva

@@ -16,8 +16,9 @@ O frontend é uma aplicação Angular 20 com componentes standalone, formulário
 - Guards de rota
 - Interceptors HTTP
 - Dashboard inicial após login
-- Indicadores de avaliações, submissões, média geral e respostas pendentes de revisão
-- Gráfico de média por avaliação em barras ou pizza
+- Indicadores de avaliações, alunos avaliados, média geral e respostas pendentes de revisão
+- Gráfico de média por avaliação em barras, colunas ou pizza
+- Página própria de relatório por avaliação
 - Exportação do dashboard em PDF via impressão do navegador
 - CRUD de avaliações
 - CRUD de questões

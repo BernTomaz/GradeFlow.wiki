@@ -2,11 +2,11 @@
 
 ## Visão Geral
 
-GradeFlow é um sistema web para criação de avaliações, definição de gabaritos estruturados, correção automática de respostas, revisão manual de resultados, importação CSV e exportação de relatórios.
+GradeFlow é um sistema web para criação de avaliações, definição de gabaritos estruturados, correção automática de respostas, revisão manual de resultados, dashboard inicial, importação CSV e exportação de relatórios.
 
 ## Status Atual
 
-O MVP principal está implementado até a etapa 11.
+O MVP principal está implementado até a etapa 11. A etapa 12 está em andamento com polimentos para demonstração.
 
 Próximas etapas:
 

@@ -18,13 +18,13 @@
 - Estratégia controlada de migrations
 - Importação CSV de submissões
 - Exportação CSV, Excel e PDF
+- Dashboard administrativo simples com indicadores e gráfico
 - Layout responsivo com sidebar recolhível
 - Tema claro, escuro e conforme o sistema
 
 ## Em Desenvolvimento
 
 - Fechamento para demonstração do MVP
-- Dashboard administrativo simples, se necessário
 - Refinamento de UX e documentação
 
 ## Próxima Etapa Operacional

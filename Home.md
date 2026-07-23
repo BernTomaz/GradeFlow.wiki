@@ -6,13 +6,12 @@ GradeFlow é um sistema web para criação de avaliações, definição de gabar
 
 ## Status Atual
 
-O MVP principal está implementado até a etapa 11. A etapa 12 está em andamento com polimentos para demonstração.
+O MVP principal está implementado e validado até a etapa 12.
 
 Próximas etapas:
 
-1. Fechamento para demonstração do MVP.
-2. Deploy público final.
-3. Recursos futuros, como turmas, upload, OCR e IA assistiva.
+1. Deploy público final.
+2. Recursos futuros, como turmas, upload, OCR e IA assistiva.
 
 ## Objetivos
 

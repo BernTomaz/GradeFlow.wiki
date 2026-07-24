@@ -44,6 +44,14 @@ Validar depois da publicação:
 - CORS
 - HTTPS
 
+## Segurança Operacional
+
+- Não versionar `.env` real.
+- Configurar `JWT_KEY`, `MSSQL_SA_PASSWORD` e `APP_DB_PASSWORD` como segredos do ambiente.
+- Fazer backup antes de aplicar migrations.
+- Aplicar migrations por script SQL idempotente, de forma controlada.
+- Validar health check da API após o deploy.
+
 ## Observação
 
 CI, Docker local e estratégia de migrations já estão preparados.

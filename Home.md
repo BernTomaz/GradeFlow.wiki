@@ -49,6 +49,14 @@ Próximas etapas:
 - Docker Compose local
 - Deploy público planejado para depois do fechamento da demonstração
 
+## Segurança Atual
+
+- Senha forte obrigatória no cadastro e alteração de senha.
+- Login com mensagem de tentativas restantes e bloqueio temporário.
+- `.env` real fora do versionamento.
+- SQL Server do Docker sem porta publicada para o host.
+- Backup local do banco Docker via script.
+
 ## Páginas
 
 - [Arquitetura](arquitetura)

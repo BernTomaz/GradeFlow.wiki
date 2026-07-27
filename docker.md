@@ -37,12 +37,14 @@ docker compose up -d --build
 
 `-d` executa os containers em segundo plano e libera o terminal.
 
-O Compose prepara o banco local e aplica `artifacts/database/gradeflow-migrations.sql` pelo serviço `sqlserver-init`. Veja [Estratégia de migrations](banco-de-dados#migrations). Ao criar uma migration nova, gere o script antes de subir o Docker:
+O Compose prepara o banco local e aplica `artifacts/database/gradeflow-migrations.sql` pelo serviço `sqlserver-init`. Veja [Estratégia de migrations](banco-de-dados#migrations). Como `artifacts/` não é versionado, gere o script antes do primeiro Docker em um clone limpo ou ao criar uma migration nova:
 
 ```powershell
 .\scripts\database\generate-migration-script.ps1
 docker compose up -d --build
 ```
+
+Se o script de migrations não existir, o `sqlserver-init` falha e a API não sobe.
 
 Para parar mantendo os dados do banco:
 
@@ -65,3 +67,5 @@ docker compose down -v
 - Health check: `http://localhost:8080/health`
 
 O SQL Server fica acessível apenas pela rede interna do Docker. A porta `1433` não é publicada no host.
+
+A rede Docker padrão do Compose é nomeada como `gradeflow-network`.

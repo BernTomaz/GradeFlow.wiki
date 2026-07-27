@@ -49,7 +49,8 @@ Validar depois da publicação:
 - Não versionar `.env` real.
 - Configurar `JWT_KEY`, `MSSQL_SA_PASSWORD` e `APP_DB_PASSWORD` como segredos do ambiente.
 - Fazer backup antes de aplicar migrations.
-- Aplicar migrations por script SQL idempotente, de forma controlada.
+- Aplicar migrations por script SQL idempotente, de forma controlada, com usuário operacional autorizado a DDL.
+- Manter o usuário da aplicação sem permissões DDL.
 - Validar health check da API após o deploy.
 
 ## Observação

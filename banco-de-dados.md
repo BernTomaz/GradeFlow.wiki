@@ -21,7 +21,7 @@ As migrations versionadas criam a estrutura relacional, relacionamentos, índice
 
 Para ambientes Docker, homologação e produção, a estratégia atual é gerar script SQL idempotente e aplicar de forma controlada antes da publicação da aplicação.
 
-O script padrão é gerado em `artifacts/database/gradeflow-migrations.sql`. Como `artifacts/` não é versionado, clones limpos precisam gerar o script antes do primeiro `docker compose up`.
+O script usado pelo Docker local fica versionado em `docker/sqlserver/gradeflow-migrations.sql`, permitindo subir um clone limpo com `docker compose up -d --build`. Ao criar uma migration nova, rode `.\scripts\database\generate-migration-script.ps1` e versione o SQL atualizado.
 
 Em produção, as migrations devem ser aplicadas por um usuário operacional autorizado a DDL. O usuário da aplicação (`gradeflow_app`) não deve aplicar migrations e deve permanecer restrito às permissões necessárias para operação.
 

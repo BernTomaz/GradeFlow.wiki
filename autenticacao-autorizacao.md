@@ -6,17 +6,19 @@ O GradeFlow usa JWT para autenticar usuários e proteger rotas da API.
 
 ## Fluxo
 
-1. Usuário realiza login.
-2. Sistema gera token JWT.
-3. Frontend armazena o token.
-4. Frontend envia o token nas requisições protegidas.
-5. API valida autenticação e permissões.
-6. Em login inválido, a API informa quantas tentativas restam.
-7. Após 5 tentativas inválidas por email e IP em 1 minuto, o login fica temporariamente bloqueado.
+1. Se o banco ainda não possui usuários, o sistema libera a configuração do primeiro Admin.
+2. Depois da configuração inicial, o cadastro público fica fechado.
+3. Usuário realiza login.
+4. Sistema gera token JWT.
+5. Frontend armazena o token.
+6. Frontend envia o token nas requisições protegidas.
+7. API valida autenticação e permissões.
+8. Em login inválido, a API informa quantas tentativas restam.
+9. Após 5 tentativas inválidas por email e IP em 1 minuto, o login fica temporariamente bloqueado.
 
 ## Senhas
 
-Cadastro e alteração de senha exigem:
+Configuração inicial, criação de usuário pelo Admin e alteração de senha exigem:
 
 - mínimo de 8 caracteres;
 - uma letra maiúscula;

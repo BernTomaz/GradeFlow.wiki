@@ -24,7 +24,6 @@
 
 ## Em Desenvolvimento
 
-- Fechamento para demonstração do MVP
 - Refinamento de UX e documentação
 
 ## Próxima Etapa Operacional

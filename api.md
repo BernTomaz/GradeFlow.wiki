@@ -23,7 +23,10 @@ A API expõe endpoints REST para avaliações, questões, submissões, correçã
 | Exportação CSV | GET `/api/assignments/{assignmentId}/export/csv` |
 | Exportação Excel | GET `/api/assignments/{assignmentId}/export/excel` |
 | Exportação PDF | GET `/api/assignments/{assignmentId}/export/pdf` |
-| Cadastro | POST `/api/auth/register` |
+| Status da configuração inicial | GET `/api/setup/status` |
+| Criação do primeiro Admin | POST `/api/setup/admin` |
+| Criação de usuário pelo Admin | POST `/api/auth/register` |
 | Login | POST `/api/auth/login` |
 | Alteração de senha | POST `/api/auth/change-password` |
+| Alteração de nome | POST `/api/auth/change-name` |
 | Reemissão de token | POST `/api/auth/refresh-token` |

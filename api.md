@@ -30,3 +30,5 @@ A API expõe endpoints REST para avaliações, questões, submissões, correçã
 | Alteração de senha | POST `/api/auth/change-password` |
 | Alteração de nome | POST `/api/auth/change-name` |
 | Reemissão de token | POST `/api/auth/refresh-token` |
+
+`DELETE /api/submissions/{id}` usa exclusão lógica: a submissão recebe `DeletedAt`, sai das listas operacionais e mantém a auditoria vinculada.

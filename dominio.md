@@ -35,6 +35,8 @@ Representa o gabarito usado pelo motor de correção.
 
 Representa o envio de respostas de um aluno.
 
+Submissões excluídas recebem `DeletedAt` e deixam de aparecer nas telas operacionais, preservando o vínculo com a auditoria.
+
 Fluxo:
 
 1. Aluno envia respostas.

@@ -15,6 +15,8 @@ O GradeFlow usa SQL Server com Entity Framework Core Migrations.
 - CorrectionLogs
 - Users
 
+`Submissions.DeletedAt` controla exclusão lógica de submissões. Os registros permanecem no banco para preservar auditoria em `CorrectionLogs`.
+
 ## Migrations
 
 As migrations versionadas criam a estrutura relacional, relacionamentos, índices e evoluções do modelo.

@@ -13,6 +13,8 @@ O frontend é uma aplicação Angular 20 com componentes standalone, formulário
 ## Recursos
 
 - Login, configuração inicial do primeiro Admin e criação de usuários pelo Admin
+- Alteração de nome e senha pelo usuário autenticado
+- Redefinição de senha temporária pelo Admin
 - Guards de rota
 - Interceptors HTTP
 - Dashboard inicial após login
@@ -29,3 +31,4 @@ O frontend é uma aplicação Angular 20 com componentes standalone, formulário
 - Exportação CSV, Excel e PDF
 - Tema claro, escuro e conforme o sistema
 - Layout responsivo com sidebar recolhível
+- Assistente Flow com ajuda contextual

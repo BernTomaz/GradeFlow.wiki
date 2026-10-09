@@ -14,7 +14,10 @@ Ferramentas:
 Comando:
 
 ```powershell
-dotnet test GradeFlow.slnx
+dotnet clean GradeFlow.slnx -m:1
+dotnet restore GradeFlow.slnx
+dotnet build GradeFlow.slnx --no-restore -m:1
+dotnet test GradeFlow.slnx --no-build -m:1
 ```
 
 ## Frontend

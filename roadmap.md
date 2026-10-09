@@ -21,6 +21,8 @@
 - Dashboard administrativo simples com indicadores e gráfico
 - Layout responsivo com sidebar recolhível
 - Tema claro, escuro e conforme o sistema
+- Assistente Flow com ajuda contextual
+- Alteração de nome, alteração de senha e redefinição de senha temporária
 
 ## Em Desenvolvimento
 

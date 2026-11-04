@@ -39,6 +39,16 @@ Os testes de regressão acrescentados cobrem:
 - Mensagens de validação por campo e mensagens amigáveis para falhas de conexão no frontend.
 - Datas da API com e sem fuso horário explícito.
 
-Na validação local destes ajustes, passaram 67 testes do backend e 10 testes do frontend. O build do frontend concluiu com aviso de tamanho do pacote inicial: aproximadamente 641 kB para a meta de 600 kB.
+Na validação de 04/11/2026, passaram 86 testes do backend e 13 testes do frontend. O build do frontend concluiu com aviso de tamanho do pacote inicial: aproximadamente 641 kB para a meta de 600 kB.
 
-Esses resultados se referem às alterações locais, cuja publicação no repositório principal ainda está pendente. A validação manual completa pela interface não foi realizada.
+As alterações estão publicadas na main e executando no Docker local. Os fluxos principais foram exercitados pela interface; a troca de senha de contas reais e uma revisão visual completa de todas as telas não foram realizadas.
+
+## Segurança e dependências — 04/11/2026
+
+- Testes cobrem bloqueio de leitura e escrita antes da troca obrigatória, substituição da sessão após alteração de senha, revogação após redefinição, usuário removido, perfil alterado e neutralização de fórmulas CSV.
+- Angular atualizado para `20.3.35`, CLI e build para `20.3.42`, e `System.Security.Cryptography.Pkcs` para `9.0.21`.
+- Auditoria .NET: nenhum pacote vulnerável apontado. `npm audit --omit=dev`: nenhum alerta.
+- Audit completo do npm: 22 alertas moderados em ferramentas de desenvolvimento, sem altos ou críticos. Não foram aplicados downgrades incompatíveis, correções forçadas nem supressões. Os alertas continuam pendentes e essas ferramentas devem processar somente fontes confiáveis.
+- Docker reconstruído: token anterior rejeitado com `401`; conta com troca pendente e sua renovação bloqueadas com `403`; Admin com nova sessão acessa normalmente (`200`).
+
+[Relatório completo dos ajustes de segurança](https://github.com/BernTomaz/GradeFlow/blob/main/docs/operacao/ajustes-seguranca-2026-11-04.md).

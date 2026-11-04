@@ -36,3 +36,13 @@ O login apenas valida a senha cadastrada. A regra de força não é reaplicada a
 Rotas protegidas retornam `401` quando o token está ausente, inválido ou expirado, e `403` quando o usuário autenticado não possui permissão.
 
 Senha pura, `PasswordHash`, JWT real e senhas de banco nunca devem ser expostos ou versionados.
+
+## Validação de sessões — 04/11/2026
+
+A API consulta o usuário atual e confere a marca da senha e o perfil do token. A marca é um resumo SHA-256 de `PasswordHash`; o hash armazenado não é exposto ao cliente.
+
+Troca ou redefinição de senha revoga tokens anteriores, inclusive para reemissão. Remoção de usuário e mudança de perfil também invalidam o acesso anterior. A reemissão usa o usuário validado naquele pedido, evitando promover uma sessão antiga durante uma redefinição concorrente.
+
+A troca obrigatória é aplicada no backend: somente a alteração de senha fica disponível entre as rotas protegidas. A resposta da alteração traz uma nova sessão, salva pelo Angular.
+
+Não houve migration nem mudança no esquema do banco. Sessões antigas precisam de novo login após a atualização. Refresh token persistente e rotacionado continua sendo recurso futuro.

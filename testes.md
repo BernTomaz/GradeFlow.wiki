@@ -52,3 +52,11 @@ As alterações estão publicadas na main e executando no Docker local. Os fluxo
 - Docker reconstruído: token anterior rejeitado com `401`; conta com troca pendente e sua renovação bloqueadas com `403`; Admin com nova sessão acessa normalmente (`200`).
 
 [Relatório completo dos ajustes de segurança](https://github.com/BernTomaz/GradeFlow/blob/main/docs/operacao/ajustes-seguranca-2026-11-04.md).
+## Validação de perfis — 05/11/2026
+
+Passaram 90 testes backend e 20 frontend. Docker reconstruído e três serviços saudáveis. Usuário concluiu a troca obrigatória das duas contas fictícias; Aluno sem atalho de criação e com mensagens de bloqueio; Professor sem acesso à avaliação sem responsável; Admin manteve os dados e a nota 3,5. Código publicado na main.
+
+Falta validar pela interface uma submissão pertencente ao próprio Aluno. Deploy público e testes de carga não foram realizados. Build mantém aviso de aproximadamente 646 kB para meta de 600 kB; auditorias de dependências não foram repetidas nesta rodada.
+
+[Relatório de permissões](https://github.com/BernTomaz/GradeFlow/blob/main/docs/operacao/validacao-permissoes-2026-11-05.md).
+

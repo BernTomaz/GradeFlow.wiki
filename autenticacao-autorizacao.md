@@ -46,3 +46,9 @@ Troca ou redefinição de senha revoga tokens anteriores, inclusive para reemiss
 A troca obrigatória é aplicada no backend: somente a alteração de senha fica disponível entre as rotas protegidas. A resposta da alteração traz uma nova sessão, salva pelo Angular.
 
 Não houve migration nem mudança no esquema do banco. Sessões antigas precisam de novo login após a atualização. Refresh token persistente e rotacionado continua sendo recurso futuro.
+## Permissões — 05/11/2026
+
+Professor precisa estar explicitamente vinculado à avaliação. Avaliações sem TeacherUserId ficam restritas ao Admin, inclusive questões, submissões e correção. Dados anteriores foram preservados, sem atribuição automática nem migration.
+
+A interface oculta atalhos de criação para Aluno e ações administrativas no detalhe de submissão. Páginas de avaliação, submissão e relatório exibem mensagem e retorno em falhas de acesso.
+
